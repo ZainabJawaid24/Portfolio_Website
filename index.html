@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <div class="logo">ZAINAB<span>DEV</span></div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- hero section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>Zainab Jawaid</span><br>Web Developer</h1>
+            <p>I create immersive digital experiences with cutting-edge web technologies. My passion is turning ideas
+                into interactive realities that captive users.</p>
+            <a href="#contact" class="cta-button">Get In Touch</a>
+        </div>
+        <div class="profile-container">
+            <div class="profile-border"></div>
+            <div class="tect-icons">
+                <i class="tect-icon" style="top: 0; left: 50%; transform: translateX(-50%);"></i>
+                <i class="tect-icon" style="top: 50%; right: 0; transform: translateY(-50%);"></i>
+                <i class="tect-icon" style="bottom: 0; left: 50%; transform: translateX(-50%);"></i>
+                <i class="tect-icon" style="top: 50%; left: 0; transform: translateY(-50%);"></i>
+            </div>
+            <img src="./images/profile.pic.jpg" alt="Profile-Picture" width="300px" class="profile-pic">
+        </div>
+    </section>
+
+    <!-- about section -->
+    <section class="about" id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>I'm a passionate and dedicated programmer with a strong foundation in web development. I enjoys
+                    exploring HTML, CSS, and JavaScript to create interactive, visually appealing websites and dynamic
+                    user experiences.</p>
+                <p>I'm currently expanding my skills through Next.js and custom CSS, focusing on responsive design and
+                    modern frameworks. I consistently challenges myself with projects that combine creativity,
+                    problem-solving, and technical precision.</p>
+                <p>My enthusiasm for coding drives me to learn continuously and stay updated with new technologies. I
+                    commitment to improvement reflects in my portfolio, showcasing practical projects and innovative
+                    solutions for real-world applications.</p>
+            </div>
+
+            <div class="skills">
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>HTML5</span>
+                        <span>100%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--target: 100%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>CSS3</span>
+                        <span>98%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--target: 98%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Bootstrap3</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--target: 95%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>JavaScript</span>
+                        <span>65%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--target: 65%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- project section-->
+    <section class="projects" id="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="project-grid">
+            <!-- 1st card -->
+            <div class="project-card">
+                <img src="./images/project1.jpg" alt="Project1" height="200px" class="project-img">
+                <div class="project-info">
+                    <h3 class="project-title">Watch Website</h3>
+                    <p class="project-description">A Sleek, responsive website showcasing elegant watches with detailed
+                        features.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">Bootstrap</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://zainabjawaid24.github.io/Bootstrap_Website/" class="project-link"><i
+                                class="fa-solid fa-up-right-from-square"></i>Live Demo</a>
+                        <a href="https://github.com/ZainabJawaid24/Bootstrap_Website.git" class="project-link"><i
+                                class="fa-brands fa-github"></i>Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2nd card -->
+            <div class="project-card">
+                <img src="./images/project2.jpg" alt="Project2" height="200px" class="project-img">
+                <div class="project-info">
+                    <h3 class="project-title">Random Quote Generator</h3>
+                    <p class="project-description">A simple web app that displays a new inspiring or fun quote every
+                        time you click a button.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://zainabjawaid24.github.io/Random_Quotes/" class="project-link"><i
+                                class="fa-solid fa-up-right-from-square"></i>Live Demo</a>
+                        <a href="https://github.com/ZainabJawaid24/Random_Quotes.git" class="project-link"><i
+                                class="fa-brands fa-github"></i>Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3rd card -->
+            <div class="project-card">
+                <img src="./images/project3.jpg" alt="Project3" height="200px" class="project-img">
+                <div class="project-info">
+                    <h3 class="project-title">Password Generator</h3>
+                    <p class="project-description">A handy tool that instantly creates strong, random passwords to keep
+                        your accounts secure.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://zainabjawaid24.github.io/Password_Generator/" class="project-link"><i
+                                class="fa-solid fa-up-right-from-square"></i>Live Demo</a>
+                        <a href="https://github.com/ZainabJawaid24/Password_Generator.git" class="project-link"><i
+                                class="fa-brands fa-github"></i>Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <div class="project-grid">
+            <!-- 4th card -->
+            <div class="project-card">
+                <img src="./images/project4.jpg" alt="Project1" height="200px" class="project-img">
+                <div class="project-info">
+                    <h3 class="project-title">Vowel Checker App</h3>
+                    <p class="project-description">A quick app that checks any word or sentence and highlights all the
+                         vowels.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">Bootstrap</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://zainabjawaid24.github.io/Vowel_Checker_App/" class="project-link"><i
+                                class="fa-solid fa-up-right-from-square"></i>Live Demo</a>
+                        <a href="https://github.com/ZainabJawaid24/Vowel_Checker_App.git" class="project-link"><i
+                                class="fa-brands fa-github"></i>Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5th card -->
+            <div class="project-card">
+                <img src="./images/project5.jpg" alt="Project2" height="200px" class="project-img">
+                <div class="project-info">
+                    <h3 class="project-title">Rock, Paper, Scissor Game</h3>
+                    <p class="project-description">An interactive game where you challenge the computer by choosing
+                         rock, paper, or scissors to test your luck and strategy.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://zainabjawaid24.github.io/Rock_Paper_Scissor/" class="project-link"><i
+                                class="fa-solid fa-up-right-from-square"></i>Live Demo</a>
+                        <a href="https://github.com/ZainabJawaid24/Rock_Paper_Scissor.git" class="project-link"><i
+                                class="fa-brands fa-github"></i>Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6th card -->
+            <div class="project-card">
+                <img src="./images/project6.jpgg.jpg" alt="Project3" height="200px" class="project-img">
+                <div class="project-info">
+                    <h3 class="project-title">Roll Dice Game</h3>
+                    <p class="project-description">A fun game that simulates rolling dice to generate random numbers
+                         for exciting play.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://zainabjawaid24.github.io/Roll_Dice_Game/" class="project-link"><i
+                                class="fa-solid fa-up-right-from-square"></i>Live Demo</a>
+                        <a href="https://github.com/ZainabJawaid24/Roll_Dice_Game.git" class="project-link"><i
+                                class="fa-brands fa-github"></i>Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- contact section -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+
+        <form class="contact-form">
+            <div class="form-group">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" id="name" class="form-input" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" id="email" class="form-input" required>
+            </div>
+
+            <div class="form-group">
+                <label for="subject" class="form-label">Subject</label>
+                <input type="text" id="subject" class="form-input" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="mesaage" class="form-textarea" required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- footer section -->
+     <footer>
+        <div class="social-links">
+            <a href="#" class="social-link"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/zainab-jawaid-15aa63386?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/_zai_nab_24_?igsh=MWM2a3Y5bHBmOTBtdg==" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <p class="copyright">&copy; 2025 ZainabDev. All rights reserved</p>
+     </footer>
+
+</body>
+
+</html>
