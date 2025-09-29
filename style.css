@@ -564,21 +564,6 @@ footer{
     }
 }
 
-/* scrollbar */
-::-webkit-scrollbar{
-    width: 10px;
-}
-::-webkit-scrollbar-track{
-    background: var(--darker-bg);
-}
-::-webkit-scrollbar-thumb{
-    background: var(--Zainab-purple);
-    border-radius: 5px;
-}
-::-webkit-scrollbar-thumb:hover{
-    background: var(--Zainab-pink);
-}
-
 /* Simple responsive tweaks */
 @media (max-width: 768px) {
   nav .nav-links {
