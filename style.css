@@ -334,96 +334,96 @@ nav {
     animation: fillBar 2s ease-out forwards;
     --target: 100%;
 }
-
-/* project section */
+/* PROJECT SECTION  */
 .projects {
-    padding: 5rem 5%;
-    position: relative;
+padding: 5rem 5%;
+position: relative;
 }
 
 .project-grid {
-    display: flex;               
-    justify-content: center;    
-    align-items: flex-start;
-    gap: 20px;                 
-    max-width: 1200px;
-    margin: 0 auto;
-    flex-wrap: nowrap;
+display: flex;
+justify-content: center;
+align-items: flex-start;
+gap: 20px;
+max-width: 1200px;
+margin: 0 auto;
+flex-wrap: nowrap;
 }
 
 .project-card {
-    width: 30%;                 
-    max-width: 320px;              
-    background-color: var(--darker-bg);
-    border-radius: 10px;
-    overflow: hidden;
-    transition: transform 0.3s ease;
-    border: 1px solid #333;
+width: 30%;
+max-width: 320px;
+background-color: var(--darker-bg);
+border-radius: 10px;
+overflow: hidden;
+transition: transform 0.3s ease;
+border: 1px solid #333;
 }
 
 .project-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 10px 20px rgba(0, 136, 255, 0.2);
-    border: 1px solid var(--Zainab-blue);
+transform: translateY(-10px);
+box-shadow: 0 10px 20px rgba(0, 136, 255, 0.2);
+border: 1px solid var(--Zainab-blue);
 }
 
 .project-img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
+width: 100%;
+height: 200px;
+object-fit: cover;
 }
 
-.project-info { 
-    padding: 1.5rem; 
+.project-info {
+padding: 1.5rem;
 }
 
 .project-title {
-    font-size: 1.3rem;
-    margin-bottom: 0.5rem;
-    color: var(--Zainab-blue);
+font-size: 1.3rem;
+margin-bottom: 0.5rem;
+color: var(--Zainab-blue);
 }
 
 .project-description {
-    color: #ccc;
-    margin-bottom: 1rem;
-    line-height: 1.5;
-    max-height: calc(1.5rem * 3);
-    overflow: hidden;
+color: #ccc;
+margin-bottom: 1rem;
+line-height: 1.5;
+max-height: calc(1.5rem * 3);
+overflow: hidden;
 }
 
 .project-tech {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-bottom: 1rem;
+display: flex;
+flex-wrap: wrap;
+gap: 0.5rem;
+margin-bottom: 1rem;
 }
 
 .tech-tag {
-    background-color: rgba(0, 136, 255, 0.2);
-    color: var(--Zainab-blue);
-    padding: 0.3rem 0.8rem;
-    border-radius: 20px;
-    font-size: 0.8rem;
+background-color: rgba(0, 136, 255, 0.2);
+color: var(--Zainab-blue);
+padding: 0.3rem 0.8rem;
+border-radius: 20px;
+font-size: 0.8rem;
 }
 
 .project-links {
-    display: flex;
-    gap: 1rem;
+display: flex;
+gap: 1rem;
 }
 
 .project-link {
-    color: white;
-    text-decoration: none;
-    font-size: 0.9rem;
-    display: flex;
-    align-items: center;
-    gap: 0.3rem;
-    transition: color 0.3s ease;
+color: white;
+text-decoration: none;
+font-size: 0.9rem;
+display: flex;
+align-items: center;
+gap: 0.3rem;
+transition: color 0.3s ease;
 }
 
-.project-link:hover { 
-    color: var(--Zainab-pink);
+.project-link:hover {
+color: var(--Zainab-pink);
 }
+
 
 /* contact section */
 .contact{
